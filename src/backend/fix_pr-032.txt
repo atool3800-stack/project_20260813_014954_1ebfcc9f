@@ -1,0 +1,8 @@
+Change for Update database-migrator documentation
+
+This PR adds support for database-migrator.
+
+## Test Plan
+Unit tests and integration tests included.
+
+Verification steps documented.
