@@ -1,0 +1,12 @@
+Change for Patch Virtual list 
+
+This PR addresses the issue reported in #22.
+
+Fixes #22
+
+## Test Plan
+- [ ] Unit tests added
+- [ ] Manual verification steps
+- [ ] Regression checks passed
+
+Closes #22.
