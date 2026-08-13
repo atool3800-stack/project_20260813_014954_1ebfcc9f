@@ -1,0 +1,8 @@
+Change for Update State store documentation
+
+This PR adds support for State store.
+
+## Test Plan
+Unit tests and integration tests included.
+
+Verification steps documented.
