@@ -1,0 +1,12 @@
+Change for Fix notification-service and add tests
+
+This PR addresses the issue reported in #151.
+
+Fixes #151
+
+## Test Plan
+- [ ] Unit tests added
+- [ ] Manual verification steps
+- [ ] Regression checks passed
+
+Closes #151.
