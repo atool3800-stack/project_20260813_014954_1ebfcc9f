@@ -1,0 +1,7 @@
+Change for Resolve database-migrator 
+
+This PR fixes the problem described in #282.
+
+Fixes #282
+
+Note: change is small, no tests included.
