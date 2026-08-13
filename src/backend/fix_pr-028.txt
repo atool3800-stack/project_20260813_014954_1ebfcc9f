@@ -1,0 +1,7 @@
+Change for Resolve user-service 
+
+This PR fixes the problem described in #303.
+
+Fixes #303
+
+Note: change is small, no tests included.
