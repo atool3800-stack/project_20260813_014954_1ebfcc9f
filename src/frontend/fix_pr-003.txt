@@ -1,0 +1,7 @@
+Change for Patch autoscaler 
+
+This PR fixes the problem described in #194.
+
+Fixes #194
+
+Note: change is small, no tests included.
