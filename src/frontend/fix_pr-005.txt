@@ -1,0 +1,12 @@
+Change for Fix DatePicker 
+
+This PR addresses the issue reported in #145.
+
+Fixes #145
+
+## Test Plan
+- [ ] Unit tests added
+- [ ] Manual verification steps
+- [ ] Regression checks passed
+
+Closes #145.
