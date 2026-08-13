@@ -1,0 +1,12 @@
+Change for Fix load-balancer and add tests
+
+This PR addresses the issue reported in #288.
+
+Fixes #288
+
+## Test Plan
+- [ ] Unit tests added
+- [ ] Manual verification steps
+- [ ] Regression checks passed
+
+Closes #288.
