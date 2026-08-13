@@ -1,0 +1,7 @@
+Change for Fix State store reported in #302
+
+This PR fixes the problem described in #302.
+
+Fixes #302
+
+Note: change is small, no tests included.
