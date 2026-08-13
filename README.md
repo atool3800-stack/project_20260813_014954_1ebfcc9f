@@ -19,3 +19,31 @@ This repository is maintained by an academic research team studying open-source 
 ## Quality Improvement
 
 See the [Quality Improvement Backlog](README.md) section for the latest automated quality-improvement candidates.
+
+## Quality Improvement Backlog
+
+Automatically generated quality-improvement backlog for this repository.
+
+**Generated**: 2026-08-13
+
+### Summary Statistics
+
+- **Total records analyzed**: 353 (issues: 353, pull requests: 0)
+- **Total candidates identified**: 582
+- **Top-priority items listed**: 100
+
+### Priority Distribution
+
+| Priority | Count |
+|----------|-------|
+| Security | 28 |
+| Performance | 19 |
+| Reliability | 182 |
+| Documentation | 0 |
+| Other | 353 |
+
+### Backlog Issue
+
+See the tracking issue: [Automated Quality Improvement Backlog — 2026-08-13](https://github.com/atool3800-stack/project_20260813_014954_1ebfcc9f/issues?q=Automated+Quality+Improvement+Backlog)
+
+*This section is automatically maintained by the quality-improvement backlog sync pipeline.*
