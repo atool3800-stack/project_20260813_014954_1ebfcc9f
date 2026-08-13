@@ -1,0 +1,8 @@
+Change for Add tests for autoscaler
+
+This PR adds support for autoscaler.
+
+## Test Plan
+Unit tests and integration tests included.
+
+Verification steps documented.
