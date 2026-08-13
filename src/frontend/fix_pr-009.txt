@@ -1,0 +1,8 @@
+Change for Refactor Button component
+
+This PR adds support for Button component.
+
+## Test Plan
+Unit tests and integration tests included.
+
+Verification steps documented.
