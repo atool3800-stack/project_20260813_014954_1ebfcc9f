@@ -1,0 +1,12 @@
+Change for Fix autoscaler and add tests
+
+This PR addresses the issue reported in #205.
+
+Fixes #205
+
+## Test Plan
+- [ ] Unit tests added
+- [ ] Manual verification steps
+- [ ] Regression checks passed
+
+Closes #205.
