@@ -1,0 +1,7 @@
+Change for Fix: address Virtual list issue
+
+This PR fixes the problem described in #191.
+
+Fixes #191
+
+Note: change is small, no tests included.
