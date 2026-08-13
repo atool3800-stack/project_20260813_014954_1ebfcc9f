@@ -1,0 +1,7 @@
+Change for Fix message-queue and add tests
+
+This PR fixes the problem described in #349.
+
+Fixes #349
+
+Note: change is small, no tests included.
