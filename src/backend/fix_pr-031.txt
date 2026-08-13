@@ -1,0 +1,12 @@
+Change for Resolve storage-volume 
+
+This PR addresses the issue reported in #332.
+
+Fixes #332
+
+## Test Plan
+- [ ] Unit tests added
+- [ ] Manual verification steps
+- [ ] Regression checks passed
+
+Closes #332.
