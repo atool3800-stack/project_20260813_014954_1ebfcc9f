@@ -1,0 +1,12 @@
+Change for Fix k8s-controller reported in #326
+
+This PR addresses the issue reported in #326.
+
+Fixes #326
+
+## Test Plan
+- [ ] Unit tests added
+- [ ] Manual verification steps
+- [ ] Regression checks passed
+
+Closes #326.
