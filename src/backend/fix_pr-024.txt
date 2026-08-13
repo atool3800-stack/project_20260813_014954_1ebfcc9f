@@ -1,0 +1,7 @@
+Change for Resolve auth-service 
+
+This PR fixes the problem described in #205.
+
+Fixes #205
+
+Note: change is small, no tests included.
